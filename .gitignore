@@ -1,0 +1,74 @@
+# =============================================
+# .gitignore — Image Captioning Project
+# =============================================
+
+# ----- Dataset (too large / licensed) -----
+data/
+*.zip
+*.tar.gz
+flickr8k/
+Images/
+captions.txt
+
+# ----- Trained Model Weights (large files) -----
+*.h5
+*.hdf5
+*.pkl
+*.pt
+*.pth
+*.ckpt
+saved_models/
+checkpoints/
+model_weights/
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.so
+
+# ----- Virtual Environments -----
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# ----- Jupyter Notebook Checkpoints -----
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ----- Kaggle Credentials (NEVER commit this) -----
+kaggle.json
+.kaggle/
+
+# ----- IDE / Editor -----
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ----- Logs & Outputs -----
+logs/
+*.log
+runs/
+tensorboard_logs/
+
+# ----- Temporary Files -----
+*.tmp
+*.temp
+tmp/
+temp/
+
+# ----- OS Files -----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
